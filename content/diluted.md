@@ -205,23 +205,16 @@ Here are some things you can do:
 	4. Let them crash out for a bit too yk, we've all been angry at rw at least once
 
 ## Remix
-The Remix mod is always a precarious mention in the FP threads. We (or from what I've seen) generally recommend it after the player has done a clean playthrough without Remix first. Exceptions are made in the case of frustration or if directly asked about Remix or if the answer involves Remix (for example: "Is there a way to passage all of my pearls with me?").  As always, it's the players decision if they want to play with it. I had Remix on my first playthrough too and didn't really mind personally. Remix brings 48 configurable changes and a LOT of unconfigurable changes. Below are how the base unchanged presets change a first playthrough, highlighting mainly the changes that impact the first playthrough, not a repeated one:
+The Remix mod is always a precarious mention in the FP threads. We (or from what I've seen) generally recommend it after the player has done a clean playthrough without Remix first. Exceptions are made in the case of frustration or if directly asked about Remix or if the answer involves Remix.  As always, it's the players decision if they want to play with it. I had Remix on my first playthrough too and didn't really mind personally. Remix brings 48 configurable changes and a LOT of unconfigurable changes. Below are how the base unchanged presets change a first playthrough, highlighting mainly the changes that impact the first playthrough, not a repeated one:
 *notes: not having Extra Tutorials enabled also gets rid of some of the base game tutorials*
 ### Remix preset
  The default preset.
- - **Loading screen tips** - [Cutscenes after the hibernation screen](https://rainworld.miraheze.org/wiki/User:Alphappy/Tips) Most of the stuff is figureout-able and mostly just draws back from the exploration (distracting, sticking spears, pipejuking, how to get X passage etc.). However, it does mention backflips, reputation, throwboosting, powerthrows, eslides, wallpounces, how to drop an item, rolling, jumping out of pipes, slides, turnboosts, polehops and other tech.
+ - **Loading screen tips** - [Cutscenes after the hibernation screen](https://rainworld.miraheze.org/wiki/User:Alphappy/Tips) Most of the stuff is figureout-able and mostly just draws back from the exploration. However, it does mention tech that you don't have to necessarily find by yourself.
  - **Extra tutorials** - Re-enables and adds new tutorial pop ups, including new images projected by the Overseer. Generally OK
- - **Key Items On Passage** - *In my opinion the biggest change to first playthroughs*. It includes Spearmaster's pearl and Rivulet's rarefaction cell. Not recommended.
+ - **Key Items On Passage** - *In my opinion the biggest change to first playthroughs*. I personally don't really like it.
 ### Classic Preset
 A preset striving to be closer to Vanilla while still having the useful QoL from Remix.
 - **Extra tutorials** - Re-enables and adds new tutorial pop ups, including new images projected by the Overseer. Generally OK
-
-## MSC changes for vanilla to watch out for
-- The den on top of LTTM_ai (wherer lttm is located) is made passthrough 
-- Pipeyard, Precipice, Gutter, Outer Expanse and it's connection to Outskirts are MSC
-- Monk has readable pearls
-- Remix automatically toggles on Extra Throwing Trajectories, which gives you the option to shoot spears up while backflipping, and to throw up and down while in 0g
-- Any UI hint/text popup that exists in vanilla gets disabled if Remix is enabled and Extra Tutorials is disabled
 
 ## Making a Thread More Engaging
 The thought of writing this came to me after having received yesterday a DM from an OP of an FP thread asking what they're doing wrong. The message, translated by me and with the greetings cut off, went along the lines of:
@@ -232,11 +225,11 @@ I'm still thinking about it 12 hours later.
 
 We sometimes juggle 50+ threads and talk a lot in some of them and have our discussions, but we should have in mind that the FP OPs don't go to Spoiler General and other channels, to them it's their only rainworldy part of the server they can interact with without getting spoiled (shoutout Misc and Offtopic channels tho).
 
-So when skimming, reading, getting pinged to help, try to find some small thing you can comment on, it doesn't have to be a profound comment, I hardly do those frankly. Take McCool's "Chimney my beloved :heartslug:" for example, it's simple, fun and shares a perspective of another player, a thing I appreciated a lot when first playing and something other OPs could possibly appreciate too. There's no wrong way to document a thread and I don't want people to think otherwise.
+So when skimming, reading, getting pinged to help, try to find some small thing you can comment on, it doesn't have to be a profound comment, I hardly do those frankly. A thing I appreciated a lot when first playing and something other OPs could possibly appreciate too. There's no wrong way to document a thread and I don't want people to think otherwise.
 
 I'll be trying some new stuff myself, here's some stuff that just came to my mind while writing this:
 
-- instead of only saying congratulations to a completed campaign, try asking a question or mention something ("which part did you like the most?"/""So what do you think of the campaign?"/"27 scav kills on Arti???") 
+- instead of only saying congratulations to a completed campaign, try asking a question or mention something ("which part did you like the most?"/""So what do you think of the campaign?")
 - Mainly just asking them what they think of something. What is their favorite region and which creature they hate the most? Sometimes players don't even think about these things and it can be fun for them to think about it.
   
 We'll see, I think it's worthwhile for me to try.
