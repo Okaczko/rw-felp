@@ -30,6 +30,7 @@ The document is separated into nine parts:
 This document will grow over time.
 
 **Spoiler Warning: This document may contain spoilers for all current campaigns (Vanilla, MSC and Watcher).** (tho there's no watcher spoilers currently, I hope)
+*Diluted version without any spoilers*: [[diluted]]
 
 ## Useful Resources
 - [Rain World Collection Index](https://rw-collection-index.github.io/): Site for easily fetching dialogue and transcripts without getting lost in the maze that is the wiki.
