@@ -98,7 +98,7 @@ Answering questions:
 - Short answers such as yes / no questions or others that can be deduced by its text length should have some extra filler, either by writing a full sentence or adding spaces around them: ||Yes, that is correct.||
 - No fplayer is like the other and with that comes preferences to tips. Not everyone is used to the "bare minimum" hint principle, some just want a direct answer and then proceed to google it after the felpers gave a vague answer. This can be done by asking what type of a hint they want (direct, small nudge, a hint). If you're still on the side of caution, include for example a "if this is too vague then tell me and I can say it more directly" so that the player has something to possibly latch onto.
 
-- Referencing something that could be considered an inside joke rather than directly congratulating could sorta diminish the significance of the players achievement. Especially the phrase "congrats on beating the tutorial" acter having done like 3 regions can spoil the amount of content of the game
+- Referencing something that could be considered an inside joke rather than directly congratulating could sorta diminish the significance of the players achievement. Especially the phrase "congrats on beating the tutorial" after having done like 3 regions can spoil the amount of content of the game
 
 Start out by **answering the bare minimum**. Don’t imply something beyond the scope of the question. This is the fine line we walk, to tell and imply the least while being clear and helpful.
 
@@ -150,7 +150,7 @@ Also remember that you can just not say anything when any message/reaction could
 
 Saying something is a mod is excellent way to unspoil someone. Better done if only one felper is the one gaslighting, if it's done by multiple people it can bring more convincing results but most the time the more people the talk the more it's obvious we're trying to convince them.
 
-However, the fplayer wants to know why things are as they are (it's the nature of our brains, we want to have a reason). As such it's better to not lie and leave the player clueless, they will arrive to their conclusion themselves, wheter correct or wrong, what matters is that it's *their* reasoning. The less you lie the better, because it's much better for a fplayer to go "dang my theory/expectation was wrong" instead of "y'all lied to me".
+However, the fplayer wants to know why things are as they are (it's the nature of our brains, we want to have a reason). As such it's better to not lie and leave the player clueless, they will arrive to their conclusion themselves, whether correct or wrong, what matters is that it's *their* reasoning. The less you lie the better, because it's much better for a fplayer to go "dang my theory/expectation was wrong" instead of "y'all lied to me".
 
 On emojis: They don't count as a spoiler as it is a form of self-expression, I mean obviously you don't put a spoiler emoji from another server in a new vanilla thread, but RWcord emojis are considered OK. I've found myself that pointing the emoji out is more spoilery than the emoji itself. 
 
@@ -240,11 +240,11 @@ Burnout from felping is a real thing. In fact, I'm writing this while being burn
 Remember, there's no quota on how much you should be active and you don't have to backread meticulously all the threads. If you feel like you need a break, then take it. It's much better to take a break than straight up burning out.
 Lowering the load can help. Maybe don't go into the very chatty threads, limit the threads you're in and you could also not backread. (I have no idea if these help, I'm the one that didn't do these things lol).
 The FOMO is sadly real and does sting even after a week. Maybe you could ask for small summaries. Also consider unfollowing the threads, because having to scroll be 50+ unread threads does NOT help.
-And while this can sound harsh from me, the threads can manage themselves even in your absemce felping-wise. That's not to say your input isn't valuable, in fact I believe every felper adds something special to the thread. 
+And while this can sound harsh from me, the threads can manage themselves even in your absence felping-wise. That's not to say your input isn't valuable, in fact I believe every felper adds something special to the thread. 
 Felping should never take priority over your mental health. Take care twin
 
 ## Afterword
-Whoa this is quite the wall! If you've read all of this you are more than suited for even the role imo, tho you should go for that one after you've completed all camapigns and are comfortable with spoilers (it's not like the role does *that* much anyway, but it *is* really useful). That said you don't have to remember or adhere to all that I've written here. Everyone has their principles and practices.
+Whoa this is quite the wall! If you've read all of this you are more than suited for even the role imo, tho you should go for that one after you've completed all campaigns and are comfortable with spoilers (it's not like the role does *that* much anyway, but it *is* really useful). That said you don't have to remember or adhere to all that I've written here. Everyone has their principles and practices.
 Anybody who helps is a felper. Don't be harsh on yourself for your mistakes, they happened and still happen to all of us. And hey, in the end each mistake and feedback will only make you better :]. 
 
 (Feel free to tell me what to add or change. There are definitely things I have missed.)
