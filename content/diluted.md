@@ -4,7 +4,7 @@
 
 "lammy mentioned" - Lammy, very much mentioned
 
-"its good but itd be better if you added *“kill 7 billion scavengers"*” - snowytaiga.mp3
+"its good but itd be better if you added *“kill 7 billion creatures"*” - snowytaiga.mp3
 
 "Holy cooking" - Cyluna
 
@@ -15,25 +15,24 @@ _(however every felper has been a great source! There's a bit from everyone)_
 
 This is my documentation on various sources, principles and tips I’ve gathered while trying to learn how to felp (first playthrough helping) properly. The main goal of this document is to give you ideas for you to think upon, not to be some Felping Gospel lol.
 
-The document is separated into nine parts:
+The document is separated into eight parts:
 
-- [Useful Resources](https://okaczko.github.io/rw-felp/#useful-resources)
-- [Basic Principles](https://okaczko.github.io/rw-felp/#basic-principles)
-- [Useful Phrases](https://okaczko.github.io/rw-felp/#great-and-vague-enough-phrases-to-use-that-i-stole-muehehehe)
-- [Specific Situations and Technicalities](https://okaczko.github.io/rw-felp/#specific-situations)
-- [Remix](https://okaczko.github.io/rw-felp/#remix)
-- [Changes the More Slugcat Expansion (MSC) adds to Vanilla](https://okaczko.github.io/rw-felp/#msc-changes-for-vanilla-to-watch-out-for)
-- [Making a Thread More Engaging](https://okaczko.github.io/rw-felp/#making-a-thread-more-engaging)
-- [Burnout](https://okaczko.github.io/rw-felp/#burnout)
-- [Afterword](https://okaczko.github.io/rw-felp/#afterword)
+- Useful Resources
+- Basic Principles
+- Useful Phrases
+- Specific Situations and Technicalities
+- Remix
+- Making a Thread More Engaging
+- Burnout
+- Afterword
 
 This document will grow over time.
 
-**Spoiler Warning: This document may contain spoilers for all current campaigns (Vanilla, MSC and Watcher).** (tho there's no watcher spoilers currently, I hope)
+**This is a *diluted* version of the felper doc to accomodate aspiring felpers that haven't been through most of the game yet. I tried to make it so that not even Survivor is spoiled. Know that the Useful Resources contain spoilers. view at your own risk.**
+**It's barebones compared to the main one, but I hope it can serve you well.**
 
 ## Useful Resources
-- [Rain World Collection Index](https://rw-collection-index.github.io/): Site for easily fetching dialogue and transcripts without getting lost in the maze that is the wiki.
-- [Rain World Wiki](https://rainworld.miraheze.org/wiki/Rain_World_Wiki): Contains every knowledge you might need. It is very extensive, so I mostly use it when I need specific numbers (f.e. How long does it take for a Karma Flower to respawn?). The region maps are also easier to navigate.
+- [Rain World Wiki](https://rainworld.miraheze.org/wiki/Rain_World_Wiki): Contains every knowledge you might need. It is very extensive, so I mostly use it when I need specific numbers (f.e. How long does it take for a fruit to respawn?). The region maps are also easier to navigate.
 -  Rain World Interactive Map [Vanilla](https://henpemaz.github.io/Rain-World-Interactive-Map/index.html) | [Downpour](https://rain-world-downpour-map.github.io/index.html) | [Watcher](https://alduris.github.io/watcher-map/): Good for room names and creature spawns
 - [Rain World Hints Stuff](https://docs.google.com/document/d/10DXL8zY8MtVefjcFskXF9xjahaHn8RdWzg_wzCMpJBk/): List of hints to use. Not complete.
 - [FP Guide Coordination](https://discord.com/channels/291184728944410624/1494522157009735730): Channel for discussion on the FP forums. When in doubt, ask there. Also useful for guides / unofficial felpers to get the attention of FP helpers. They have the ability to edit post titles, delete messages and use the .repost command to remove spoilers.
@@ -53,7 +52,7 @@ What counts as a spoiler? **Anything** past the tutorial, so:
 - Creature names, descriptions and visuals, except for green and pink lizards, batflies, overseers and playable slugcats.
 	- Mentioning slugcats by name or showing them is fine, abilities are not!
 - Item names, descriptions and visuals, except blue fruits, rocks and spears.
-- Mechanics such as lizard taming and reputation, except for the rain timer.
+- Advanced mechanics that are not directly mentioned in the base game, rain timer should be fine 
 
 **The above mentioned exceptions are for player made titles and starting messages. Helpers and guides should not mention these before the player encounters them!**
 
@@ -80,7 +79,7 @@ When interacting with players:
 - Do not be afraid to laugh at the players jokes or clips but avoid poking fun at their theories. Avoid getting swept away in jokes or off-topic conversation when a player is asking for help
 - Always encourage curiosity and experimentation! Don’t let their curiosity go to waste by telling them the outcome, let them find it themselves.
 - Don't mention the creatures by the fan-agreed names unless the player is already aware of them. It's always fun seeing people make names for things :]
-  	- This includes the gendering of Iterators and Slugcats.
+  	- This includes the gendering of slugcats etc.
 - Let the player be wrong.
 
 Often times part of felping is helping out players who are struggling. To preserve the nature of exploration we tend to be rather conservative with handing out hints; first opting for minor nudges but we can give out more moderate or even major hints if necessary.
@@ -99,15 +98,9 @@ Answering questions:
 - Short answers such as yes / no questions or others that can be deduced by its text length should have some extra filler, either by writing a full sentence or adding spaces around them: ||Yes, that is correct.||
 - No fplayer is like the other and with that comes preferences to tips. Not everyone is used to the "bare minimum" hint principle, some just want a direct answer and then proceed to google it after the felpers gave a vague answer. This can be done by asking what type of a hint they want (direct, small nudge, a hint). If you're still on the side of caution, include for example a "if this is too vague then tell me and I can say it more directly" so that the player has something to possibly latch onto.
 
-- Referencing something that could be considered an inside joke rather than directly congratulating could sorta diminish the significance of the players achievement. Especially the phrase "congrats on beating the tutorial" for Watcher prologue (plus saying that also semi spoils roughly the amount of content in the DLC)
+- Referencing something that could be considered an inside joke rather than directly congratulating could sorta diminish the significance of the players achievement. Especially the phrase "congrats on beating the tutorial" acter having done like 3 regions can spoil the amount of content of the game
 
 Start out by **answering the bare minimum**. Don’t imply something beyond the scope of the question. This is the fine line we walk, to tell and imply the least while being clear and helpful.
-
-- Example:
-	> "general question for dialogue: is there missable character specific dialogue that you can only get after meeting five pebbles? I would hate to miss dialogue but I also don't wanna limit myself by going to 5p first every single time"
-
-	>  "Answer: ||Yes, there is dialogue you can only access after meeting Five Pebbles in the Monk campaign.||"
-- Notice the mention of Five Pebbles and Monk. Lammy (the one who answered here) talks only with the present knowledge.
 
 Sometimes you can also ask: "Can I see ___?" (F.e. the map, hibernation screen, current room) to get an information without directly telling the player what you are looking for.
 - A use case of this is to see if the player has used any passage and if they are aware of them.
@@ -128,9 +121,7 @@ Non hidden achievements and the tutorial area are not considered spoilers.
 
 - Screenshots of achievements are historically fine. They don't say much anyway. But as always it depends on the situation.
 
-Talking about the Remix Mod and its toggles is considered a rather big hint. There can also be spoilers in the settings. Recommend at caution, in the case the player is particularly struggling or if they are not on their first playthrough. [(Further discussion about it here)](https://okaczko.github.io/rw-felp/#remix)
-
-Telling players that MSC campaigns have a non-ascension ending is okay after they finish the respective campaign (for example if they ascend with Spearmaster without delivering the pearl).
+Talking about the Remix Mod and its toggles is considered a rather big hint. There can also be spoilers in the settings. Recommend at caution, in the case the player is particularly struggling or if they are not on their first playthrough. Further discussion about it later.
 
 If the player is lost, it can be helpful asking which regions they have visited before. This is especially useful if the post does not start from the beginning, or if you are out of the loop on their prior explorations. 
 - Simple nudges in case of a lost player can be encouraging them to make use of their in-game map, which is also accessible from the sleep screen and in the main menu.
@@ -161,20 +152,19 @@ Saying something is a mod is excellent way to unspoil someone. Better done if on
 
 However, the fplayer wants to know why things are as they are (it's the nature of our brains, we want to have a reason). As such it's better to not lie and leave the player clueless, they will arrive to their conclusion themselves, wheter correct or wrong, what matters is that it's *their* reasoning. The less you lie the better, because it's much better for a fplayer to go "dang my theory/expectation was wrong" instead of "y'all lied to me".
 
-On emojis: They don't count as a spoiler as it is a form of self-expression, I mean obviously you don't put a Five Pebbles emoji from another server in a new vanilla thread, but RWcord meojis arw considered OK. I've found myself that pointing the emoji out is more spoilery than the emoji itself. 
+On emojis: They don't count as a spoiler as it is a form of self-expression, I mean obviously you don't put a spoiler emoji from another server in a new vanilla thread, but RWcord emojis are considered OK. I've found myself that pointing the emoji out is more spoilery than the emoji itself. 
 
 Not every frustration has to be met with tips and how-to, sometimes just encouraging and supporting the fplayer is great by itself.
 
-Pink lizards can take a magenta/red-ish colors. When a fplayer that is playing Surv or Monk mention a red, they might be talking about a pink. As such don't be like "You've met a red???". (like I do sometimes uhoh)
+Acting surprised can also spoil something. Like for example the fplayer meets a creature, makes a name for it that is used/reminds of something and then tells the thread and you go "What you met x?!!??!!?, but that's mega late game"
 
 Tip for backreading: Don't forget you can use `Mark as unread` and `Create reminder` functions, which can help you with responding to messages and keeping track. You also don't have ti read it all, most of the time I just skim.
 
 #### creature and region names
-- fplayers don't have access to names of creatures. Making their own names is encouraged and it's fun. Take note that expressing confusion can signify to the fplayer that their name isn't "correct". Most often you *can* deduce the creature by the made up name. Problem becomes when you gotta use it and you don't know the vocabulary. Either ask if they're fine with community-agreed creature names or try to use simplifications (noodlefly --> spaghetti sword bug, overseer --> yellow guide/friend).
-- fplayers also make region acronyms. As such get used to FA - Farm Arrays, ST - Subterranean etc. 
+- fplayers don't have access to names of creatures. Making their own names is encouraged and it's fun. Take note that expressing confusion can signify to the fplayer that their name isn't "correct". Most often you *can* deduce the creature by the made up name. Problem becomes when you gotta use it and you don't know the vocabulary. Either ask if they're fine with community-agreed creature names or try to use simplifications
+- fplayers also make region acronyms. As such get used to OU - Outskirts etc.
 	- especially diabolical are subregion acronyms, watch out for those
-- on note for subregions, some fplayers think of them as the name for the region when having just entered them (example: entering the Leg/Underhang/Wall), so calling it Exterior can just bring confusion and potentially spoil the regions significance (Exterior appears on the Regions tab and in campaign select tho)
-- [here's a link to a now not maintained list of creature nicknames](https://discord.com/channels/291184728944410624/1270823904247546017/1278887406204096605)
+- on note for subregions, some fplayers think of them as the name for the region when having just entered them, so calling it by the entire name can just bring confusion and potentially spoil the regions significance (the region name appears on the Regions tab and in campaign select tho)
 
 In the FP Coordination Channel:
 - Feel free to make use of this channel whenever you feel unsure or have a question about how to felp. You can forward player questions and discuss your answer to make sure it aligns with the guidelines
@@ -199,55 +189,13 @@ In the FP Coordination Channel:
 
 ## Specific Situations
 
-### I ate LttM's neurons and now I feel bad
-- "This is up to you whether you wanna live with it or not. If you hibernated then the fate is sealed" - Exanimoso (is that name supposed to be Italian or am I on acid)
-- Generally it can be useful to remind them in this situation that the game only saves when you successfully hibernate.
-- If they have not eaten all of the neurons they can be replaced by bringing some from Five Pebbles. One way to make the player less upset is to suggest they can make it up to Moon in the future.
-
-### What is Inv and how do I get them?
-- First ask what the player knows about them, avoid telling them anything more that could be a spoiler. It’s unlikely for players to find Inv without outside input, and meant to be found by solving a riddle from the RW community.
-	- *Original riddle:* 
-		`Chant His name upon 7 or 8 inscribed bricks of a pillar`
-		`His name can be found in the door of the desert`
-		`It does not matter whenever the door is opened, closed or passed through. The lock is the key and the key is the means.`
-		`Do as you have done before, give it a name`
-
-	- *The one made by felpers (better imo. Give the orignal first tho and let them decide):*
-		`The bottom of the top, an oasis in the desert`
-		`A friend's true name, scrawled in pink`
-		`A column of seven or eight bricks, each inscribed`
-		`Call out to them, and another will answer`
-
-### I can't see anything in Shaded Citadel!
-- You can tell them to experiment with everything they can see, there are several sources of light available.
-- The upper parts of the region are also less dark and easier to navigate.
-- In any case, the ingame map can be a useful tool as it displays the terrain and can be recommended to take advantage of!
-
 ### Just finished my first playthrough! Now what?
 - Completing Monk or Survivor will unlock Hunter, as well as Artificer and Gourmand (MSC enabled) and Watcher (Watcher enabled).
 	- Generally we recommend playing Watcher after completing the MSC campaigns, even if it unlocks rather early.
 - You can encourage them to try any of the other campaigns; or continue playing on the one they just finished. After all, there might be still many more things to see and find.
 
-### Frustrations with Hunter
-- If they struggle with Hunter’s difficulty, they can always go back and continue playing Monk / Survivor, or, with MSC enabled, try out any of the other campaigns.
-- If Hunter is the last campaign remaining or they are insisting on playing it:
-	- "You might benefit from trying to just get as far as you can, without restarting. Or if it's your route that's not working, try to reroute" - **McCool**
-- Minor hint: The timer is not as tight as one might think.
-- Some player’s might not be aware that the Depths set your karma to 10 if available.
-	- If they are running out of cycles and feel like they cannot finish the campaign due to insufficient karma you can encourage them to try going to the Depths anyways.
-- If the player is close to running out of cycles and considers restarting the campaign, you can ask what they know or think will happen if the counter reaches zero, and encourage them to find out.  
-
-### Player asks a non-rhetorical lore question (example: is LTTM gonna die??)
+### Player asks a big non-rhetorical lore question
 - As felpers felp, players might start to focus their curiosity on the felpers as a source of lore instead of the game itself. Most oftentimes "this is a question the game can answer" works well. Of course if the fplayer wants a direct answer then we should give it with a warning
-
-### Player gets scales the Wall for the first time. Doesn't know where to go
-- This situation is always iffy. The fplayer just worked through the Wall which is no easy feat and they "only" get an Echo and see the [pipe at the top right](https://rain-world-downpour-map.github.io/map.html?slugcat=white&region=UW&room=UW_A12). Ask what they've tried and tell them that there's many ways to get anywhere, whether its the methods or paths. This happens most often after the fplayer kills Moon and gets lost because the overseer prefers the Shaded>Leg>Underhang route and stays there for most of the time, while void spawn are mainly present in Shaded and Shoreline (they do point you to Memory Crypts tho). Best thing is that the west of Underhang doesn't have Grapple Worms on Monk/Surv without MSC, so they'd have to go all the way back through Shaded, Leg, Underhang and FP. That can be an insane backtrack. Many find it just to tell them of the tech/ways to get up there, I myself am on the "you should explore the parts you haven't been to yet", however fplayer takes the priority. It's always a pity because in my opinion lower Exterior and Five Pebbles region has incredible storytelling.
-- This is irrelevant on repeated playthroughs, this is only for the first encounter with this room
-- Small list of ways on how to get up in in [UW_A12](https://rain-world-downpour-map.github.io/map.html?slugcat=white&region=UW&room=UW_A12): Grapple Worms in Chimney, backflip spear, Squidcada
-
-### Player forgets Spearmaster's pearl. Doesn't know what to do
-- Unless prompted, don't indicate anything. If the FPlayer asks what to do then you can say something like "Do you remember something important in this campaign?"/"did you notice anything about your encounter with five pebbles?". Just don't point them directly. Some felpers try to point to the Broadcast ending and some are fine with the FPlayer going to only ascend. Your call. There have been instances of just devtooling it in but uhhhhhhhhh...
-- Remix has Key Item Tracking, its on by default and makes it so that the pearl doesn't get completely lost, key items are visible on the map while Passaging iirc, but most often fplayer don't notice the pearl and leave it close to Pebbles (The pearl goes with you through the pipe, it wont stay in Pebbles's room)
 
 ### Player is very much frustrated with the game
 Here are some things you can do:
