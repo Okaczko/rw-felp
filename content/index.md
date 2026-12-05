@@ -40,7 +40,9 @@ This document will grow over time.
 - [FP Guide Coordination](https://discord.com/channels/291184728944410624/1494522157009735730): Channel for discussion on the FP forums. When in doubt, ask there. Also useful for guides / unofficial felpers to get the attention of FP helpers. They have the ability to edit post titles, delete messages and use the .repost command to remove spoilers.
 - [Remix Mod Presets](https://rainworld.miraheze.org/wiki/Remix/Rain_World_Remix#Presets): Wiki article of the presets and explanation of all the toggles. I recommend reading this because the Remix Mod can add changes to how the game is experienced.
 - [RW Tech Wiki](https://rwtechwiki.github.io/): Wiki about movement and exploits. Useful for explaining any tech as they also provide gifs there.
+- [Movement Google Doc](https://docs.google.com/document/d/1o3gouaiHsHT2H9d2HD5gDhgmoWwoL94gSFt7Ka1-vDk/edit?tab=t.0#heading=h.ibdwg0v51mwb): Great place to get gifs and explanations from.
 - [Nicknames for creatures](https://discord.com/channels/291184728944410624/1270823904247546017/1278887406204096605) - Old Fp-Coord message about various nicknames for the Rain World creatures. Made by user23848.
+- [Inv guide made by Nora](https://docs.google.com/document/d/1rlH14XhZKXjNYGhkEuNFcz1XYS_PykythEHC56ED6pE/): detailed guide to inv by Nora.
 
 ## Basic Principles
 
@@ -206,6 +208,7 @@ In the FP Coordination Channel:
 - If they have not eaten all of the neurons they can be replaced by bringing some from Five Pebbles. One way to make the player less upset is to suggest they can make it up to Moon in the future.
 
 ### What is Inv and how do I get them?
+- Inv is unlocked by typing "sofanthiel" or "sofantheil" in the main menu (its really lenient on keyboard) or for controller input "... --- ..-. .- -. - .... .. . .-.." while in main menu, dots being left bumper and lines being right bumper
 - First ask what the player knows about them, avoid telling them anything more that could be a spoiler. It’s unlikely for players to find Inv without outside input, and meant to be found by solving a riddle from the RW community.
 	- *Original riddle:* 
 		`Chant His name upon 7 or 8 inscribed bricks of a pillar`
