@@ -170,7 +170,14 @@ Not every frustration has to be met with tips and how-to, sometimes just encoura
 
 Pink lizards can take a magenta/red-ish colors. When a fplayer that is playing Surv or Monk mention a red, they might be talking about a pink. As such don't be like "You've met a red???". (like I do sometimes uhoh)
 
-Tip for backreading: Don't forget you can use `Mark as unread` and `Create reminder` functions, which can help you with responding to messages and keeping track. You also don't have ti read it all, most of the time I just skim.
+Tip for backreading: Don't forget you can use `Mark as unread` and `Create reminder` functions, which can help you with responding to messages and keeping track. You also don't have ti read it all, most of the time I just skim. You can also use the `reply` function to create a hook you can go to.
+
+You can pretend to be clueless/not knowledgeable about something to not directly indicate a direct answer. Example: 
+`i always die before i catch up to eat food before hibernating`
+`And there's no food along the way?`
+`I lwk don't remember much I haven't been there in a while`
+`yup i sometimes see baby centipedes but like only two of them and not enough to hibernate`
+`Two are not enough?`
 
 #### creature and region names
 - fplayers don't have access to names of creatures. Making their own names is encouraged and it's fun. Take note that expressing confusion can signify to the fplayer that their name isn't "correct". Most often you *can* deduce the creature by the made up name. Problem becomes when you gotta use it and you don't know the vocabulary. Either ask if they're fine with community-agreed creature names or try to use simplifications (noodlefly --> spaghetti sword bug, overseer --> yellow guide/friend).
