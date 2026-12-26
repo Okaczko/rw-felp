@@ -156,6 +156,8 @@ Big content mods such as region mods, new campaigns / slugcats or mods that dras
 
 When talking about or recommending mods, note and warn that the Steam Workshop can have spoilers. Linking the mod can help this, so that the fplayer doesnt have to move through Steam Workshop
 
+It's generally best to avoid questions like "Hey have you seen x", "Do you know about x" because it rarely works well, causes confusion and most often spoils the person. Either ask indirect questions like "Where have you been?", "Which creatures have you seen?", to which you will ideally not elaborate that you didn't get what you were looking for (for example: oh so you haven't seen it yet) (eh not that big but it's still a bit on the edge). You can try to search up words, pins, images in the thread to make sure. But if you aren't 100% sure then its best to just not send that one meme image that can run the risk of a spoiler.
+
 Try to avoid confirming the player's thoughts with emojis and reactions such as Saintsmirk etc.
 
 Also remember that you can just not say anything when any message/reaction could imply something. That said, even being silent can imply something, in that case use the good ol' "try and find out" for example
